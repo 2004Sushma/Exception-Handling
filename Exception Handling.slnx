@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Exception Handling/Exception Handling.csproj" />
+  <Project Path="Negative Numbers/Negative Numbers.csproj" />
+  <Project Path="null values/null values.csproj" />
+  <Project Path="ot of range/ot of range.csproj" />
+</Solution>
